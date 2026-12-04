@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estefano AI | Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="chat-container">
+
+        <header class="chat-header">
+            <div class="profile">
+                <div class="avatar">E</div>
+                <div class="profile-info">
+                    <h1>Estefano AI</h1>
+                    <span><span class="status-dot"></span> En línea</span>
+                </div>
+            </div>
+            <button class="new-chat" id="newChat" title="Nuevo chat">
+                +
+            </button>
+        </header>
+
+        <section class="chat-messages" id="chatMessages">
+            <div class="welcome">
+                <div class="welcome-avatar">E</div>
+                <h2>Hola, soy Estefano.</h2>
+                <p>
+                    Puedes preguntarme sobre mi formación,
+                    experiencia laboral, conocimientos y proyectos.
+                </p>
+
+                <div class="suggestions">
+                    <button class="suggestion">¿Dónde estudiaste?</button>
+                    <button class="suggestion">¿Qué experiencia tienes?</button>
+                    <button class="suggestion">¿Qué tecnologías manejas?</button>
+                    <button class="suggestion">¿Qué proyectos realizaste?</button>
+                </div>
+            </div>
+        </section>
+
+        <form class="chat-input-area" id="chatForm">
+            <div class="input-wrapper">
+                <textarea
+                    id="userInput"
+                    placeholder="Escribe tu mensaje..."
+                    rows="1"
+                    autocomplete="off"
+                ></textarea>
+
+                <button type="submit" id="sendButton" title="Enviar mensaje">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 19V5M5 12L12 5L19 12"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+
+            <p class="input-footer">
+                Estefano AI · Asistente informativo personal
+            </p>
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
